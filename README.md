@@ -1,2 +1,2 @@
-# odin
+# ODIN
 Orchestrated Development Intelligence Network
