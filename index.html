@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>ODIN — AI-First Software Architecture</title>
+<meta name="description" content="ODIN: Orchestrated Development Intelligence Network — The world's first fully agentic software development lifecycle."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="topnav">
+  <div class="nav-inner">
+    <div class="logo">⬡ ODIN</div>
+    <ul class="nav-links">
+      <li><a href="#layer1">Intent</a></li>
+      <li><a href="#layer2">Strategy</a></li>
+      <li><a href="#layer3">Forge</a></li>
+      <li><a href="#layer4">Crucible</a></li>
+      <li><a href="#layer5">Deploy</a></li>
+      <li><a href="#layer6">Oracle</a></li>
+      <li><a href="#compare">Compare</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <canvas id="neural-canvas"></canvas>
+  <div class="hero-content">
+    <div class="hero-badge">⬡ A New Era of Engineering</div>
+    <h1 class="hero-title">
+      <span class="gradient-text">ODIN</span>
+    </h1>
+    <p class="hero-subtitle">Orchestrated Development Intelligence Network</p>
+    <p class="hero-desc">The world's first fully agentic software lifecycle.<br/>Humans provide <em>intent</em>. Agents engineer everything else.</p>
+    <div class="hero-cta">
+      <a href="#layer1" class="btn-primary">Explore Architecture</a>
+      <a href="#compare" class="btn-ghost">See the Shift</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-n">6</span><span class="stat-l">Core Layers</span></div>
+      <div class="stat"><span class="stat-n">24+</span><span class="stat-l">Specialized Agents</span></div>
+      <div class="stat"><span class="stat-n">0</span><span class="stat-l">Human-Written Code</span></div>
+    </div>
+  </div>
+  <div class="scroll-hint">↓ scroll to explore</div>
+</section>
+
+<!-- PROBLEM -->
+<section id="problem">
+  <div class="container">
+    <div class="section-label">The Problem</div>
+    <h2>AI-<em>Assisted</em> is Still Human-<em>Dependent</em></h2>
+    <p class="section-desc">Today's "AI-enhanced" pipelines are a retrofit — intelligence bolted onto a fundamentally human workflow. Copilot completes lines. Humans still architect. ChatGPT suggests. Humans still decide. CI/CD runs. Humans still write it.</p>
+    <div class="problem-grid">
+      <div class="problem-card">
+        <span class="p-icon">⚠️</span>
+        <h4>Fragmented Intelligence</h4>
+        <p>Point tools at every stage with no shared context or memory between them.</p>
+      </div>
+      <div class="problem-card">
+        <span class="p-icon">⚠️</span>
+        <h4>Intent Decay</h4>
+        <p>What a user wants gets distorted through PRDs, tickets, standups, and code reviews.</p>
+      </div>
+      <div class="problem-card">
+        <span class="p-icon">⚠️</span>
+        <h4>Human Bottlenecks</h4>
+        <p>Every handoff — design to dev, dev to QA, QA to ops — introduces delay and error.</p>
+      </div>
+      <div class="problem-card">
+        <span class="p-icon">⚠️</span>
+        <h4>Static Codebase</h4>
+        <p>Code written once, then maintained — never autonomously improved to match evolving intent.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUR LAWS -->
+<section id="laws">
+  <div class="container">
+    <div class="section-label">Core Philosophy</div>
+    <h2>The Four Laws of ODIN</h2>
+    <div class="laws-grid">
+      <div class="law-card" data-n="01">
+        <h3>Intent is the Source of Truth</h3>
+        <p>Code is a derivative artifact. The <strong>Semantic Goal Graph</strong> is what gets versioned — not bytes.</p>
+      </div>
+      <div class="law-card" data-n="02">
+        <h3>Agents are First-Class Engineers</h3>
+        <p>Every traditional engineering role maps to a specialized agent class with its own memory, tools, and scope.</p>
+      </div>
+      <div class="law-card" data-n="03">
+        <h3>Adversarial by Default</h3>
+        <p>Every artifact produced is immediately attacked by red-team agents. Trust is earned, not assumed.</p>
+      </div>
+      <div class="law-card" data-n="04">
+        <h3>Continuous Alignment</h3>
+        <p>The system perpetually checks that live production behavior matches the original human intent.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PIPELINE OVERVIEW -->
+<section id="pipeline">
+  <div class="container">
+    <div class="section-label">Architecture</div>
+    <h2>The ODIN Pipeline</h2>
+    <div class="pipeline-flow">
+      <a href="#layer1" class="pipe-node" style="--c:#818cf8">
+        <span class="pipe-num">01</span>
+        <span class="pipe-name">Intent Crystallization</span>
+      </a>
+      <div class="pipe-arrow">↓</div>
+      <a href="#layer2" class="pipe-node" style="--c:#22d3ee">
+        <span class="pipe-num">02</span>
+        <span class="pipe-name">Strategic Mind</span>
+      </a>
+      <div class="pipe-arrow">↓</div>
+      <a href="#layer3" class="pipe-node" style="--c:#f59e0b">
+        <span class="pipe-num">03</span>
+        <span class="pipe-name">The Forge ⚙️</span>
+      </a>
+      <div class="pipe-arrow">↓</div>
+      <a href="#layer4" class="pipe-node" style="--c:#ef4444">
+        <span class="pipe-num">04</span>
+        <span class="pipe-name">The Crucible 🔥</span>
+      </a>
+      <div class="pipe-arrow">↓</div>
+      <a href="#layer5" class="pipe-node" style="--c:#10b981">
+        <span class="pipe-num">05</span>
+        <span class="pipe-name">Living Deployment 🌐</span>
+      </a>
+      <div class="pipe-arrow">↓</div>
+      <a href="#layer6" class="pipe-node" style="--c:#c084fc">
+        <span class="pipe-num">06</span>
+        <span class="pipe-name">The Oracle Loop 🔮</span>
+      </a>
+      <div class="pipe-arrow loop-arrow">↺ feeds back to Layer 1</div>
+    </div>
+  </div>
+</section>
+
+<!-- LAYER 1 -->
+<section id="layer1" class="layer" style="--lc:#818cf8">
+  <div class="container">
+    <div class="layer-header">
+      <div class="layer-badge" style="background:rgba(129,140,248,.15);color:#818cf8">Layer 01</div>
+      <h2>Intent Crystallization</h2>
+      <p class="layer-desc">Transform raw human thought into a computable, unambiguous semantic structure. This is where software begins — not in a ticket, but in a <strong>conversation</strong>.</p>
+    </div>
+    <div class="layer-body">
+      <div class="agents-grid">
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(129,140,248,.2)">🎙️</div>
+          <h4>Harvest Agent</h4>
+          <p>Multimodal intake: parses text, voice transcripts, uploaded diagrams, and documents to extract structured goals.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(129,140,248,.2)">❓</div>
+          <h4>Ambiguity Resolver</h4>
+          <p>Identifies vague or conflicting requirements and asks the minimum number of clarifying questions to resolve them.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(129,140,248,.2)">👤</div>
+          <h4>Persona Modeler</h4>
+          <p>Automatically builds user personas and use-case maps from intent signals — no user research docs required.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(129,140,248,.2)">📏</div>
+          <h4>Constraint Extractor</h4>
+          <p>Identifies non-functional requirements: latency SLAs, security posture, accessibility standards, budget caps.</p>
+        </div>
+      </div>
+      <div class="artifact-showcase">
+        <div class="artifact-label">Output: Semantic Goal Graph (SGG)</div>
+        <div class="code-block">
+<pre><code>{
+  <span class="k">"goal"</span>: <span class="s">"User places an order in under 3 taps"</span>,
+  <span class="k">"priority"</span>: <span class="n">0.95</span>,
+  <span class="k">"constraints"</span>: [<span class="s">"latency &lt; 200ms"</span>, <span class="s">"WCAG 2.1 AA"</span>],
+  <span class="k">"conflicts_with"</span>: [<span class="s">"offline_mode_goal"</span>],
+  <span class="k">"persona"</span>: <span class="s">"mobile_user_age_25_40"</span>,
+  <span class="k">"confidence"</span>: <span class="n">0.91</span>
+}</code></pre>
+        </div>
+        <div class="artifact-note">💡 This SGG — not code — is committed to Semantic Version Control</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LAYER 2 -->
+<section id="layer2" class="layer" style="--lc:#22d3ee">
+  <div class="container">
+    <div class="layer-header">
+      <div class="layer-badge" style="background:rgba(34,211,238,.15);color:#22d3ee">Layer 02</div>
+      <h2>Strategic Mind</h2>
+      <p class="layer-desc">No human architect needed. The Strategic Mind autonomously designs system architecture from the SGG — generating competing blueprints, simulating them, and selecting the best.</p>
+    </div>
+    <div class="layer-body">
+      <div class="agents-grid">
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(34,211,238,.15)">🧩</div>
+          <h4>Architect Agent</h4>
+          <p>Generates 3–5 competing architecture blueprints from the SGG, each optimized for different constraint profiles.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(34,211,238,.15)">📊</div>
+          <h4>Simulation Agent</h4>
+          <p>Runs cost, latency, and scale simulations on each blueprint before a single line of code is written.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(34,211,238,.15)">🔮</div>
+          <h4>Tech Oracle</h4>
+          <p>Selects the optimal tech stack per domain, free from tribal preferences, using live benchmark and CVE data.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(34,211,238,.15)">🛡️</div>
+          <h4>Dependency Sentinel</h4>
+          <p>Flags supply chain risks, license conflicts, and outdated dependencies before they enter the architecture.</p>
+        </div>
+      </div>
+      <div class="artifact-showcase">
+        <div class="artifact-label">Output: Architecture Contract (AC)</div>
+        <div class="ac-grid">
+          <div class="ac-item">📐 Component graph</div>
+          <div class="ac-item">🔌 API surface contracts</div>
+          <div class="ac-item">🔀 Data flow diagrams</div>
+          <div class="ac-item">🔒 Security boundaries</div>
+          <div class="ac-item">💰 Cost projections</div>
+          <div class="ac-item">⚡ Performance targets</div>
+        </div>
+        <div class="artifact-note">💡 Human may review and veto choices — but does not design them</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LAYER 3 -->
+<section id="layer3" class="layer" style="--lc:#f59e0b">
+  <div class="container">
+    <div class="layer-header">
+      <div class="layer-badge" style="background:rgba(245,158,11,.15);color:#f59e0b">Layer 03</div>
+      <h2>The Forge ⚙️</h2>
+      <p class="layer-desc">A swarm of parallel Feature Forge Agents builds every component simultaneously. They coordinate through <strong>contracts</strong>, not meetings — no standups, no blockers, no merge conflicts from miscommunication.</p>
+    </div>
+    <div class="layer-body">
+      <div class="agents-grid">
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(245,158,11,.15)">⚙️</div>
+          <h4>Feature Forge Agents</h4>
+          <p>N parallel agents, each owning one feature/service end-to-end. They run simultaneously, not sequentially.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(245,158,11,.15)">🤝</div>
+          <h4>Contract Broker</h4>
+          <p>Enforces API contracts between all agents. No agent can break another's interface — violations halt and reroute.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(245,158,11,.15)">📋</div>
+          <h4>Semantic Interface Registry</h4>
+          <p>The shared source of truth for all interfaces. Agents declare what they provide and consume — live.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(245,158,11,.15)">✍️</div>
+          <h4>Documentation Scribe</h4>
+          <p>Auto-generates inline docs, READMEs, and runbooks as code is written — documentation is never an afterthought.</p>
+        </div>
+      </div>
+      <div class="forge-innovation">
+        <div class="innovation-label">⚡ Key Innovation: Agent-to-Agent Contracts (A2AC)</div>
+        <div class="a2ac-flow">
+          <div class="a2ac-step">
+            <div class="a2ac-num">1</div>
+            <p>Forge Agent A <strong>declares</strong>: <code>GET /orders/{'{id}'}</code> returns <code>OrderSchema</code></p>
+          </div>
+          <div class="a2ac-arrow">→</div>
+          <div class="a2ac-step">
+            <div class="a2ac-num">2</div>
+            <p>Forge Agent B <strong>reads</strong> the registry and codes <em>to</em> that contract automatically</p>
+          </div>
+          <div class="a2ac-arrow">→</div>
+          <div class="a2ac-step">
+            <div class="a2ac-num">3</div>
+            <p>If Agent A changes the contract, <strong>all consumers are automatically notified and re-patched</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LAYER 4 -->
+<section id="layer4" class="layer" style="--lc:#ef4444">
+  <div class="container">
+    <div class="layer-header">
+      <div class="layer-badge" style="background:rgba(239,68,68,.15);color:#ef4444">Layer 04</div>
+      <h2>The Crucible 🔥</h2>
+      <p class="layer-desc">Validation is not a phase — it is continuous. Every artifact is attacked before it advances. The most radical agent in this layer checks something no test framework has ever checked before.</p>
+    </div>
+    <div class="layer-body">
+      <div class="agents-grid">
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(239,68,68,.15)">🗡️</div>
+          <h4>Red Team Agent</h4>
+          <p>Attempts to break every feature via adversarial prompting, role escalation, and malformed input sequences.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(239,68,68,.15)">🎲</div>
+          <h4>Fuzzing Agent</h4>
+          <p>Generates millions of random inputs looking for crashes, undefined behavior, and data corruption.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(239,68,68,.15)">🔐</div>
+          <h4>Security Agent</h4>
+          <p>Runs OWASP Top-10 checks, CVE scans, secret detection, SAST, and DAST continuously — not just at release.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(239,68,68,.15)">⚖️</div>
+          <h4>Compliance Agent</h4>
+          <p>Automatically checks each build against GDPR, HIPAA, SOC2, or custom regulatory policy rules.</p>
+        </div>
+      </div>
+      <div class="artifact-showcase crucible-highlight">
+        <div class="artifact-label">🌟 The World's First: Intent Conformance Checker</div>
+        <div class="conformance-compare">
+          <div class="conf-col old">
+            <div class="conf-head">Traditional Tests Ask:</div>
+            <p>"Does the code do what the <strong>programmer wrote</strong>?"</p>
+          </div>
+          <div class="conf-vs">VS</div>
+          <div class="conf-col new">
+            <div class="conf-head">Intent Conformance Asks:</div>
+            <p>"Does the code do what the <strong>human intended</strong>?"</p>
+          </div>
+        </div>
+        <div class="code-block" style="margin-top:1.5rem">
+<pre><code><span class="c"># SGG Goal: "User places an order in under 3 taps"</span>
+<span class="k">Agent</span> synthesizes end-to-end scenario from SGG node
+→ Runs scenario in headless simulation
+→ Counts tap-equivalents: <span class="n">2</span> ✅ 
+→ Measures latency: <span class="n">148ms</span> ✅  (<span class="s">&lt; 200ms constraint</span>)
+→ <span class="k">PASS</span> — promoted to Living Deployment</code></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LAYER 5 -->
+<section id="layer5" class="layer" style="--lc:#10b981">
+  <div class="container">
+    <div class="layer-header">
+      <div class="layer-badge" style="background:rgba(16,185,129,.15);color:#10b981">Layer 05</div>
+      <h2>Living Deployment 🌐</h2>
+      <p class="layer-desc">The system deploys, monitors, evolves, and heals itself in production. Zero human operational toil. Infrastructure is not provisioned by hand — it is generated dynamically by agents who understand the architecture.</p>
+    </div>
+    <div class="layer-body">
+      <div class="agents-grid">
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(16,185,129,.15)">☁️</div>
+          <h4>Infrastructure Agent</h4>
+          <p>Provisions cloud resources dynamically. IaC is generated — never hand-written. Right-sizes from day one.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(16,185,129,.15)">🐤</div>
+          <h4>Canary Agent</h4>
+          <p>Manages gradual traffic shifting — 1% → 10% → 50% → 100%. Rolls back instantly on any anomaly signal.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(16,185,129,.15)">👁️</div>
+          <h4>Sentinel Agent</h4>
+          <p>360° monitoring: latency, errors, business KPIs, and user behavior signals — all correlated in real time.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(16,185,129,.15)">💊</div>
+          <h4>Self-Healing Agent</h4>
+          <p>Detects failures and applies fixes autonomously — restarts, scaling events, config patches — before users notice.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(16,185,129,.15)">🌪️</div>
+          <h4>Chaos Engineer Agent</h4>
+          <p>Continuously injects controlled failures into production to expose and harden weak points proactively.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(16,185,129,.15)">💰</div>
+          <h4>Cost Optimizer Agent</h4>
+          <p>Monitors resource usage and right-sizes infrastructure continuously — not just once at architecture time.</p>
+        </div>
+      </div>
+      <div class="artifact-showcase">
+        <div class="artifact-label">Autonomous Release Pipeline</div>
+        <div class="release-steps">
+          <div class="rel-step">Forge builds</div><div class="rel-arr">→</div>
+          <div class="rel-step">Crucible validates</div><div class="rel-arr">→</div>
+          <div class="rel-step">Infra provisioned</div><div class="rel-arr">→</div>
+          <div class="rel-step">Canary 1%</div><div class="rel-arr">→</div>
+          <div class="rel-step">Sentinel watches (10 min)</div><div class="rel-arr">→</div>
+          <div class="rel-step">Auto-promote to 100%</div>
+        </div>
+        <div class="artifact-note">💡 Humans are <strong>notified</strong> of deployments, not asked to approve them</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LAYER 6 -->
+<section id="layer6" class="layer" style="--lc:#c084fc">
+  <div class="container">
+    <div class="layer-header">
+      <div class="layer-badge" style="background:rgba(192,132,252,.15);color:#c084fc">Layer 06</div>
+      <h2>The Oracle Loop 🔮</h2>
+      <p class="layer-desc">The loop that makes ODIN truly alive. Production behavior is continuously compared to original human intent. Drift is detected, analyzed, and corrected — often without a human ever knowing there was an issue.</p>
+    </div>
+    <div class="layer-body">
+      <div class="agents-grid">
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(192,132,252,.15)">📡</div>
+          <h4>Drift Detector</h4>
+          <p>Compares production behavior against SGG goals in real time. Alerts when software drifts from intent.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(192,132,252,.15)">🔬</div>
+          <h4>Insight Agent</h4>
+          <p>Analyzes real user behavior patterns and surfaces emergent needs not in the original SGG.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(192,132,252,.15)">🗺️</div>
+          <h4>Evolution Planner</h4>
+          <p>Proposes new SGG nodes based on real-world usage — software that grows to meet users where they are.</p>
+        </div>
+        <div class="agent-card">
+          <div class="agent-icon" style="background:rgba(192,132,252,.15)">🎓</div>
+          <h4>Retrospective Agent</h4>
+          <p>Learns from past Forge and Crucible runs to make future agent execution faster and more accurate.</p>
+        </div>
+      </div>
+      <div class="artifact-showcase oracle-loop-vis">
+        <div class="artifact-label">The Continuous Evolution Cycle</div>
+        <div class="cycle-flow">
+          <div class="cycle-node">Production Telemetry</div>
+          <div class="cycle-arr">→</div>
+          <div class="cycle-node">Oracle Loop Analysis</div>
+          <div class="cycle-arr">→</div>
+          <div class="cycle-node">SGG Updated</div>
+          <div class="cycle-arr">→</div>
+          <div class="cycle-node">Strategic Mind Re-runs</div>
+          <div class="cycle-arr">→</div>
+          <div class="cycle-node">Forge patches delta</div>
+          <div class="cycle-arr">→</div>
+          <div class="cycle-node">Crucible validates</div>
+          <div class="cycle-arr">→</div>
+          <div class="cycle-node">Canary deploys</div>
+          <div class="cycle-arr cycle-back">↺ loop</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEMANTIC VERSION CONTROL -->
+<section id="svc">
+  <div class="container">
+    <div class="section-label">Innovation</div>
+    <h2>Semantic Version Control</h2>
+    <p class="section-desc">Traditional git tracks bytes. ODIN tracks <em>meaning</em>.</p>
+    <div class="svc-grid">
+      <div class="svc-row">
+        <div class="svc-concept">Commit</div>
+        <div class="svc-arrow">→</div>
+        <div class="svc-def">A change in the Semantic Goal Graph</div>
+      </div>
+      <div class="svc-row">
+        <div class="svc-concept">Branch</div>
+        <div class="svc-arrow">→</div>
+        <div class="svc-def">An alternative interpretation of a goal</div>
+      </div>
+      <div class="svc-row">
+        <div class="svc-concept">Merge</div>
+        <div class="svc-arrow">→</div>
+        <div class="svc-def">Conflict resolution between two goal branches via Ambiguity Resolver</div>
+      </div>
+      <div class="svc-row">
+        <div class="svc-concept">Tag</div>
+        <div class="svc-arrow">→</div>
+        <div class="svc-def">A snapshot of the SGG corresponding to a production deployment</div>
+      </div>
+      <div class="svc-row">
+        <div class="svc-concept">Blame</div>
+        <div class="svc-arrow">→</div>
+        <div class="svc-def">Traced to the human who authored the intent — not the agent that wrote the code</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROLE COMPARISON -->
+<section id="compare">
+  <div class="container">
+    <div class="section-label">The Shift</div>
+    <h2>What Changes for Humans</h2>
+    <p class="section-desc">No roles are eliminated — they are <strong>elevated</strong>. Humans move from execution to intent authority.</p>
+    <div class="table-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Traditional Role</th>
+            <th>ODIN Equivalent</th>
+            <th>Human Involvement</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Product Manager</td><td>Intent Author</td><td>Authors goals in natural language</td></tr>
+          <tr><td>Business Analyst</td><td>Harvest Agent + Ambiguity Resolver</td><td>Reviews SGG for accuracy</td></tr>
+          <tr><td>Solution Architect</td><td>Strategic Mind</td><td>Veto power on architecture</td></tr>
+          <tr><td>Senior Developer</td><td>Feature Forge Agent (×N)</td><td>None unless drift detected</td></tr>
+          <tr><td>QA Engineer</td><td>The Crucible</td><td>Reviews conformance report</td></tr>
+          <tr><td>DevOps / SRE</td><td>Living Deployment Agents</td><td>Configure policy thresholds</td></tr>
+          <tr><td>Tech Lead</td><td>Contract Broker + Style Guardian</td><td>None — fully automated</td></tr>
+          <tr><td>Data Analyst</td><td>Insight Agent + Oracle Loop</td><td>Reviews emergent SGG proposals</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- SECURITY -->
+<section id="security">
+  <div class="container">
+    <div class="section-label">Trust Model</div>
+    <h2>Zero-Trust Agent Network</h2>
+    <div class="security-grid">
+      <div class="sec-card">
+        <span class="sec-icon">🪪</span>
+        <h4>Cryptographic Agent Identity</h4>
+        <p>Every agent has a signed identity and a declared permission scope. Cross-scope reads/writes are blocked at runtime.</p>
+      </div>
+      <div class="sec-card">
+        <span class="sec-icon">🔏</span>
+        <h4>Signed Communication</h4>
+        <p>All inter-agent messages are cryptographically signed and logged to an immutable audit trail.</p>
+      </div>
+      <div class="sec-card">
+        <span class="sec-icon">👮</span>
+        <h4>Guardian Agent</h4>
+        <p>Watches for misbehaving agents: prompt injection, scope violations, or anomalous resource usage patterns.</p>
+      </div>
+      <div class="sec-card">
+        <span class="sec-icon">🚨</span>
+        <h4>Dead Man's Switch</h4>
+        <p>Human override is always available. A single command halts the entire pipeline and freezes the last known-good state.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-logo">⬡ ODIN</div>
+    <p class="footer-tag">Orchestrated Development Intelligence Network</p>
+    <p class="footer-sub">A new architecture for the era of Agentic AI · 2026</p>
+    <div class="footer-sep"></div>
+    <p class="footer-law"><em>"The best software is the kind you never had to write."</em></p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
