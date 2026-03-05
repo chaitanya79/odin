@@ -1,0 +1,25 @@
+[project]
+name = "odin-runtime"
+version = "0.1.0"
+description = "ODIN Agent Runtime — base class and lifecycle for all ODIN agents"
+requires-python = ">=3.12"
+dependencies = [
+    "nats-py>=2.7.0",
+    "neo4j>=5.18.0",
+    "litellm>=1.35.0",
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.2.0",
+    "opentelemetry-api>=1.24.0",
+    "opentelemetry-sdk>=1.24.0",
+    "opentelemetry-exporter-otlp>=1.24.0",
+    "structlog>=24.1.0",
+    "anyio>=4.3.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.1.0",
+    "pytest-asyncio>=0.23.0",
+    "ruff>=0.4.0",
+]

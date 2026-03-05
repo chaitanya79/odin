@@ -1,0 +1,10 @@
+[project]
+name = "odin-graph"
+version = "0.1.0"
+description = "ODIN Neo4j Semantic Goal Graph client"
+requires-python = ">=3.12"
+dependencies = [
+    "neo4j>=5.18.0",
+    "pydantic>=2.7.0",
+    "structlog>=24.1.0",
+]

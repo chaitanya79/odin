@@ -1,0 +1,15 @@
+2026-03-05 01:38:29.675+0000 INFO  Starting...
+2026-03-05 01:38:30.858+0000 INFO  This instance is ServerId{2783eb84} (2783eb84-9d46-47fe-8c67-ad950b81e340)
+2026-03-05 01:38:32.873+0000 INFO  ======== Neo4j 4.4.37 ========
+2026-03-05 01:38:36.674+0000 INFO  Initializing system graph model for component 'security-users' with version -1 and status UNINITIALIZED
+2026-03-05 01:38:36.685+0000 INFO  Setting up initial user from `auth.ini` file: neo4j
+2026-03-05 01:38:36.686+0000 INFO  Creating new user 'neo4j' (passwordChangeRequired=false, suspended=false)
+2026-03-05 01:38:36.730+0000 INFO  Setting version for 'security-users' to 3
+2026-03-05 01:38:36.743+0000 INFO  After initialization of system graph model component 'security-users' have version 3 and status CURRENT
+2026-03-05 01:38:36.755+0000 INFO  Performing postInitialization step for component 'security-users' with version 3 and status CURRENT
+2026-03-05 01:38:38.221+0000 INFO  Bolt enabled on localhost:7687.
+2026-03-05 01:38:39.224+0000 INFO  Remote interface available at http://localhost:7474/
+2026-03-05 01:38:39.228+0000 INFO  id: D5B219F29C80EF3256D812F0EE1A673CA1178B9CA8315FC2B6BA1E875CB65BC9
+2026-03-05 01:38:39.228+0000 INFO  name: system
+2026-03-05 01:38:39.229+0000 INFO  creationDate: 2026-03-05T01:38:34.3Z
+2026-03-05 01:38:39.229+0000 INFO  Started.

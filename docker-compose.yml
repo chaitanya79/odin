@@ -1,0 +1,101 @@
+version: "3.9"
+
+services:
+  # ---- Neo4j: Semantic Goal Graph storage ----
+  neo4j:
+    image: neo4j:5.18
+    container_name: odin-neo4j
+    ports:
+      - "7474:7474"   # Browser UI
+      - "7687:7687"   # Bolt
+    environment:
+      NEO4J_AUTH: neo4j/odin_secret
+      NEO4J_PLUGINS: '["apoc"]'
+      NEO4J_apoc_export_file_enabled: "true"
+      NEO4J_dbms_memory_heap_max__size: 512m
+    volumes:
+      - neo4j_data:/data
+    healthcheck:
+      test: ["CMD", "cypher-shell", "-u", "neo4j", "-p", "odin_secret", "RETURN 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  # ---- NATS JetStream: Agent message bus ----
+  nats:
+    image: nats:2.10-alpine
+    container_name: odin-nats
+    ports:
+      - "4222:4222"   # Client
+      - "8222:8222"   # HTTP monitoring
+    command: ["-js", "-m", "8222"]
+    healthcheck:
+      test: ["CMD", "nats-server", "--help"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  # ---- etcd: Semantic Interface Registry ----
+  etcd:
+    image: bitnami/etcd:3.5
+    container_name: odin-etcd
+    ports:
+      - "2379:2379"
+      - "2380:2380"
+    environment:
+      ALLOW_NONE_AUTHENTICATION: "yes"
+      ETCD_ADVERTISE_CLIENT_URLS: http://etcd:2379
+    volumes:
+      - etcd_data:/bitnami/etcd
+    healthcheck:
+      test: ["CMD", "etcdctl", "endpoint", "health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ---- Gitea: Living codebase storage ----
+  gitea:
+    image: gitea/gitea:1.21
+    container_name: odin-gitea
+    ports:
+      - "3000:3000"
+      - "222:22"
+    environment:
+      GITEA__database__DB_TYPE: sqlite3
+      GITEA__server__ROOT_URL: http://localhost:3000
+    volumes:
+      - gitea_data:/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  # ---- Grafana: Observability ----
+  grafana:
+    image: grafana/grafana:10.4.0
+    container_name: odin-grafana
+    ports:
+      - "3001:3000"
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: odin_secret
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    volumes:
+      - grafana_data:/var/lib/grafana
+
+  # ---- OpenTelemetry Collector ----
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.96.0
+    container_name: odin-otel
+    ports:
+      - "4317:4317"   # gRPC
+      - "4318:4318"   # HTTP
+    command: ["--config=/etc/otel/config.yaml"]
+    volumes:
+      - ./infra/monitoring/otel-config.yaml:/etc/otel/config.yaml
+
+volumes:
+  neo4j_data:
+  etcd_data:
+  gitea_data:
+  grafana_data:

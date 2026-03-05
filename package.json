@@ -1,0 +1,19 @@
+{
+  "name": "odin",
+  "private": true,
+  "workspaces": [
+    "surfaces/*",
+    "surfaces/dashboard",
+    "surfaces/intent-ui",
+    "surfaces/api-gateway"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0"
+  },
+  "packageManager": "pnpm@9.0.0"
+}

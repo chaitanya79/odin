@@ -1,0 +1,9 @@
+[project]
+name = "odin-bus"
+version = "0.1.0"
+description = "ODIN NATS JetStream message bus wrapper"
+requires-python = ">=3.12"
+dependencies = [
+    "nats-py>=2.7.0",
+    "structlog>=24.1.0",
+]

@@ -1,0 +1,12 @@
+[project]
+name = "odin-harvest-agent"
+version = "0.1.0"
+description = "ODIN Harvest Agent — Layer 1, Intent Crystallization"
+requires-python = ">=3.12"
+dependencies = [
+    "odin-runtime",
+    "odin-graph",
+    "odin-bus",
+    "litellm>=1.35.0",
+    "structlog>=24.1.0",
+]
